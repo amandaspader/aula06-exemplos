@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+<head>
+    <meta charset='utf-8'>
+    <title>SisBib - Cadastro de Livros</title>
+</head>
+<body>
+    
+    <h1>Sistema de Biblioteca - SisBib</h1>
+    <h2>Cadastrar Novo Livro</h2>
+
+    <form action="create.php" method="POST">
+        <table>
+            <tr>
+                <td><label>Título: </label></td>
+                <td><input type="text" name="titulo" required/></td>
+            </tr>
+            <tr>
+                <td><label>Autor: </label></td>
+                <td><input type="text" name="autor" required/></td>
+            </tr>
+        </table>
+        <br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+    </form>
+
+</body>
+</html>
